@@ -4,348 +4,298 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>My Portfolio</title>
-
-    <!-- CSS -->
+    <title>Rajkapur Kushwaha | Portfolio</title>
+    <meta name="description" content="Professional portfolio website for Rajkapur Kushwaha, a modern web developer.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
-    <!-- ================= NAVBAR ================= -->
-    <header>
-        <nav class="navbar">
-
-            <div class="logo">
-                MyPortfolio
-            </div>
+    <header class="site-header">
+        <nav class="navbar container">
+            <a href="#home" class="brand" aria-label="Rajkapur Kushwaha home">
+                <span>R</span> Rajkapur
+            </a>
 
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
-            <button id="menuBtn">☰</button>
-
+            <a href="#contact" class="nav-cta">Hire Me</a>
+            <button id="menuBtn" aria-label="Toggle menu">☰</button>
         </nav>
     </header>
 
+    <main>
+        <section id="home" class="hero container">
+            <div class="hero-copy">
+                <p class="eyebrow">Available for freelance work</p>
+                <h1>Designing <span>digital experiences</span> that feel premium.</h1>
+                <p class="lead">
+                    I’m Rajkapur Kushwaha, a web developer focused on building modern, responsive,
+                    and user-friendly websites that help brands stand out online.
+                </p>
 
-    <!-- ================= HOME ================= -->
-    <section id="home" class="hero">
+                <div class="actions">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
 
-        <div class="hero-content">
-
-            <p>Hello, I'm</p>
-
-            <h1>Rajkapur Kushwaha</h1>
-
-            <h2>Web Developer</h2>
-
-            <p>
-                I create modern, responsive and user-friendly
-                websites using HTML, CSS and JavaScript.
-            </p>
-
-            <div class="buttons">
-                <a href="#projects" class="btn">
-                    View Projects
-                </a>
-
-                <a href="#contact" class="btn btn-outline">
-                    Contact Me
-                </a>
+                <div class="hero-metrics">
+                    <div>
+                        <strong>2+</strong>
+                        <span>Years experience</span>
+                    </div>
+                    <div>
+                        <strong>10+</strong>
+                        <span>Projects finished</span>
+                    </div>
+                    <div>
+                        <strong>100%</strong>
+                        <span>Client focus</span>
+                    </div>
+                </div>
             </div>
 
+            <div class="hero-visual">
+                <div class="profile-card">
+                    <div class="image-wrap">
+                        <img src="./assests/image/raj.jpg" alt="Rajkapur Kushwaha portrait">
+                    </div>
+                    <div class="status-badge">Open to work</div>
+                    <div class="mini-card">
+                        <p class="mini-label">Current focus</p>
+                        <h3>Responsive Web Design</h3>
+                        <span>UI/UX • Frontend • Modern Interfaces</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="trusted-bar container">
+            <span>Core strengths</span>
+            <div class="pill-group">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>React</span>
+                <span>Responsive Design</span>
+                <span>UI/UX</span>
+            </div>
         </div>
 
-        <div class="hero-image">
-            <img src="./assests/image/raj.jpg" alt="Rajkapur Kushwaha">
+        <section id="about" class="section">
+            <div class="container about-grid">
+                <div class="section-intro">
+                    <p class="section-kicker">About me</p>
+                    <h2>Creating clean, high-impact web experiences.</h2>
+                    <p>
+                        I enjoy turning ideas into polished digital products with strong visual design,
+                        smooth interactions, and performance-driven development.
+                    </p>
+                    <p>
+                        My goal is simple: build websites that not only look beautiful but also deliver
+                        clarity, usability, and real value for users.
+                    </p>
+                </div>
+
+                <div class="about-panel">
+                    <div class="info-box">
+                        <span>Name</span>
+                        <strong>Rajkapur Kushwaha</strong>
+                    </div>
+                    <div class="info-box">
+                        <span>Email</span>
+                        <strong>rajkapurkushwaha025@gmail.com</strong>
+                    </div>
+                    <div class="info-box">
+                        <span>Location</span>
+                        <strong>Birgunj, Nepal</strong>
+                    </div>
+                    <div class="info-box">
+                        <span>Experience</span>
+                        <strong>2+ Years</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="section alt-bg">
+            <div class="container">
+                <div class="heading-row">
+                    <div>
+                        <p class="section-kicker">What I do</p>
+                        <h2>Design and development for modern brands.</h2>
+                    </div>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="icon">🌐</div>
+                        <h3>Website Design</h3>
+                        <p>Clean and engaging interfaces designed to communicate your message clearly.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="icon">⚙️</div>
+                        <h3>Frontend Development</h3>
+                        <p>Responsive web pages built with clean code and smooth user interaction.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="icon">📱</div>
+                        <h3>Responsive UI</h3>
+                        <p>Optimized layouts that look great on mobile, tablet, and desktop screens.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section dark-section">
+            <div class="container">
+                <div class="heading-row center">
+                    <div>
+                        <p class="section-kicker light">My skills</p>
+                        <h2>Tools and technologies I use.</h2>
+                    </div>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>HTML</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="progress"><div class="progress-bar html"></div></div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>CSS</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress"><div class="progress-bar css"></div></div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>JavaScript</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress"><div class="progress-bar javascript"></div></div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span>React</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="progress"><div class="progress-bar react"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="heading-row center">
+                    <div>
+                        <p class="section-kicker">Selected work</p>
+                        <h2>Projects built with precision and purpose.</h2>
+                    </div>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card project-one">
+                        <div class="project-icon">🌐</div>
+                        <h3>Portfolio Website</h3>
+                        <p>A sleek personal portfolio built for clear storytelling and strong first impressions.</p>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                        </div>
+                        <a href="#" class="project-link">View project <span>→</span></a>
+                    </article>
+
+                    <article class="project-card project-two">
+                        <div class="project-icon">🛒</div>
+                        <h3>E-commerce UI</h3>
+                        <p>An online store concept with product discovery, clean pricing cards, and mobile-ready layout.</p>
+                        <div class="tags">
+                            <span>UX</span>
+                            <span>CSS</span>
+                            <span>Responsive</span>
+                        </div>
+                        <a href="#" class="project-link">View project <span>→</span></a>
+                    </article>
+
+                    <article class="project-card project-three">
+                        <div class="project-icon">📱</div>
+                        <h3>App Landing Page</h3>
+                        <p>A modern landing page focused on product value, marketing flow, and conversion.</p>
+                        <div class="tags">
+                            <span>JavaScript</span>
+                            <span>UI/UX</span>
+                            <span>Marketing</span>
+                        </div>
+                        <a href="#" class="project-link">View project <span>→</span></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <div class="container contact-grid">
+                <div class="contact-copy">
+                    <p class="section-kicker">Let’s talk</p>
+                    <h2>Ready to build something amazing?</h2>
+                    <p>
+                        Whether you need a fresh portfolio, landing page, or interactive web experience,
+                        I’m ready to help bring your idea to life.
+                    </p>
+
+                    <div class="contact-points">
+                        <div>
+                            <span>Email</span>
+                            <strong>rajkapurkushwaha025@gmail.com</strong>
+                        </div>
+                        <div>
+                            <span>Location</span>
+                            <strong>Birgunj, Nepal</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="contactForm" class="contact-form">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <input type="email" id="email" placeholder="Your Email" required>
+                    <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© 2026 Rajkapur Kushwaha. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">GitHub</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Instagram</a>
+            </div>
         </div>
-
-    </section>
-
-
-    <!-- ================= ABOUT ================= -->
-    <section id="about" class="section">
-
-        <h2 class="section-title">
-            About Me
-        </h2>
-
-        <div class="about-container">
-
-            <div class="about-text">
-
-                <h3>Who Am I?</h3>
-
-                <p>
-                    I am a passionate web developer who enjoys
-                    creating beautiful and functional websites.
-                </p>
-
-                <p>
-                    I enjoy learning new technologies and
-                    developing creative solutions for real-world
-                    problems.
-                </p>
-
-            </div>
-
-            <div class="about-info">
-
-                <p>
-                    <strong>Name:</strong>
-                    Rajkapur Kushwaha
-                </p>
-
-                <p>
-                    <strong>Email:</strong>
-                    rajkapurkushwaha025@gmail.com
-                </p>
-
-                <p>
-                    <strong>Location:</strong>
-                    Birgunj, Nepal
-                </p>
-
-                <p>
-                    <strong>Experience:</strong>
-                    2+ Years
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= SKILLS ================= -->
-    <section id="skills" class="section dark">
-
-        <h2 class="section-title">
-            My Skills
-        </h2>
-
-        <div class="skills-container">
-
-            <div class="skill">
-                <div class="skill-header">
-                    <span>HTML</span>
-                    <span>95%</span>
-                </div>
-
-                <div class="progress">
-                    <div class="progress-bar html"></div>
-                </div>
-            </div>
-
-
-            <div class="skill">
-                <div class="skill-header">
-                    <span>CSS</span>
-                    <span>90%</span>
-                </div>
-
-                <div class="progress">
-                    <div class="progress-bar css"></div>
-                </div>
-            </div>
-
-
-            <div class="skill">
-                <div class="skill-header">
-                    <span>JavaScript</span>
-                    <span>80%</span>
-                </div>
-
-                <div class="progress">
-                    <div class="progress-bar javascript"></div>
-                </div>
-            </div>
-
-
-            <div class="skill">
-                <div class="skill-header">
-                    <span>React</span>
-                    <span>75%</span>
-                </div>
-
-                <div class="progress">
-                    <div class="progress-bar react"></div>
-                </div>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= PROJECTS ================= -->
-    <section id="projects" class="section">
-
-        <h2 class="section-title">
-            My Projects
-        </h2>
-
-        <div class="projects-container">
-
-            <!-- Project 1 -->
-            <div class="project-card">
-
-                <div class="project-image">
-                    🌐
-                </div>
-
-                <h3>Portfolio Website</h3>
-
-                <p>
-                    A responsive personal portfolio website
-                    created using HTML, CSS and JavaScript.
-                </p>
-
-                <div class="tags">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                </div>
-
-                <a href="#" class="project-link">
-                    View Project →
-                </a>
-
-            </div>
-
-
-            <!-- Project 2 -->
-            <div class="project-card">
-
-                <div class="project-image">
-                    🛒
-                </div>
-
-                <h3>E-Commerce Website</h3>
-
-                <p>
-                    An online shopping website with products,
-                    responsive design and interactive features.
-                </p>
-
-                <div class="tags">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JS</span>
-                </div>
-
-                <a href="#" class="project-link">
-                    View Project →
-                </a>
-
-            </div>
-
-
-            <!-- Project 3 -->
-            <div class="project-card">
-
-                <div class="project-image">
-                    📱
-                </div>
-
-                <h3>Mobile App</h3>
-
-                <p>
-                    A modern mobile application interface
-                    designed for a great user experience.
-                </p>
-
-                <div class="tags">
-                    <span>JavaScript</span>
-                    <span>UI/UX</span>
-                </div>
-
-                <a href="#" class="project-link">
-                    View Project →
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= CONTACT ================= -->
-    <section id="contact" class="section dark">
-
-        <h2 class="section-title">
-            Contact Me
-        </h2>
-
-        <div class="contact-container">
-
-            <div class="contact-info">
-
-                <h3>Let's Work Together</h3>
-
-                <p>
-                    Have a project or opportunity?
-                    Send me a message.
-                </p>
-
-                <p>
-                    📧 your@email.com
-                </p>
-
-                <p>
-                    📍 Your City
-                </p>
-
-            </div>
-
-
-            <form id="contactForm">
-
-                <input type="text" id="name" placeholder="Your Name" required>
-
-                <input type="email" id="email" placeholder="Your Email" required>
-
-                <textarea id="message" rows="6" placeholder="Your Message" required></textarea>
-
-                <button type="submit" class="btn">
-                    Send Message
-                </button>
-
-            </form>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= FOOTER ================= -->
-    <footer>
-
-        <p>
-            © 2026 Your Name. All Rights Reserved.
-        </p>
-
-        <div class="social-links">
-            <a href="#">GitHub</a>
-            <a href="#">LinkedIn</a>
-            <a href="#">Instagram</a>
-        </div>
-
     </footer>
 
-
-    <!-- JavaScript -->
     <script src="script.js"></script>
-
 </body>
 
 </html>
